@@ -25,11 +25,11 @@ I sent ping, nmap scan, web and FTP traffic from Kali to Metasploite. I captured
 Use a firewall, close ports you don't need, and use HTTPS and SFTP.
 
 ## Screenshots
-![Ping](evidence/1-ping.png)
-![Port Scan](evidence/2-scan.png)
-![Web](evidence/3-http.png)
-![FTP](evidence/4-ftp.png)
-![Scapy](evidence/5-scapy.png)
+![Ping](Evidence/Ping.png)
+![Port Scan](Evidence/Scan.png)
+![Web](Evidence/Http.png)
+![FTP](Evidence/Ftp.png)
+![Scapy](Evidence/Scapy.png)
 
 ## What I learned
 How to capture packets, use filters and spot a port scan.
